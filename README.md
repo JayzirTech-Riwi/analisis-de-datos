@@ -17,7 +17,7 @@ Ejercicios de análisis e ingeniería de datos con Python, pandas, PostgreSQL, P
 | [`preparacion prueba de desempeño 1`](preparacion%20prueba%20de%20desempe%C3%B1o%201) | Plan de estudio de 10 días, flashcards y ejercicio práctico |
 | [`airflow_practical_exercise`](airflow_practical_exercise) | Primer DAG de Airflow y análisis de ventas con Apache Spark |
 | [`data_analysis_riwi`](data_analysis_riwi) | API de ejercicio con FastAPI y Pydantic |
-| [`English`](English) | Hojas de vida en inglés y método STAR |
+| [`English`](English) | Ejercicio del método STAR |
 | [`helpers`](helpers) | Guías rápidas de pandas y Power BI |
 | [`sessions`](sessions) | Presentaciones de clase |
 
