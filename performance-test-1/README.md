@@ -109,7 +109,7 @@ Antes de ejecutar el proyecto, asegúrese de contar con:
 Si utiliza Git:
 
 ```bash
-git clone <https://github.com/JayzirTech/Performance-Test-1---Data-Analysis.git>
+git clone <https://github.com/JayzirTech-Riwi/analisis-de-datos.git>
 ```
 
 Ingrese posteriormente a la carpeta del proyecto:
