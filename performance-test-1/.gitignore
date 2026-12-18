@@ -1,0 +1,94 @@
+# ==========================================
+# Python
+# ==========================================
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+ENV/
+
+# Archivos compilados
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribuciones
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ==========================================
+# Jupyter Notebook
+# ==========================================
+
+.ipynb_checkpoints/
+
+# ==========================================
+# Variables de entorno / Credenciales
+# ==========================================
+
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# Datos locales
+# ==========================================
+
+# Archivos CSV descargados o generados
+*.csv
+
+# Archivos Excel
+*.xlsx
+*.xls
+
+# Archivos temporales de datos
+*.tmp
+*.temp
+
+# ==========================================
+# PostgreSQL
+# ==========================================
+
+*.sql
+*.dump
+*.backup
+
+# ==========================================
+# IDE / Editores
+# ==========================================
+
+.vscode/
+.idea/
+
+# ==========================================
+# Sistema operativo
+# ==========================================
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# Linux
+*~
+
+# ==========================================
+# Logs
+# ==========================================
+
+*.log
+
+# ==========================================
+# Archivos temporales
+# ==========================================
+
+*.swp
+*.swo
+*.bak
+*.tmp
